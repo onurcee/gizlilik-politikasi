@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ünlü Technic mobil uygulaması gizlilik politikası.">
+  <title>Ünlü Technic — Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --brand: #2a8091;
+      --brand-dark: #1b5f6d;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dbe4ee;
+      --bg: #f4f8fb;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: linear-gradient(180deg, #e8f3f6 0%, var(--bg) 220px);
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    header {
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(42, 128, 145, 0.12);
+      color: var(--brand-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.75rem, 4vw, 2.2rem);
+      line-height: 1.2;
+      color: var(--brand-dark);
+    }
+
+    .updated {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem 1.35rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.15rem;
+      color: var(--brand-dark);
+    }
+
+    h2:first-child { margin-top: 0; }
+
+    p, li { color: #1e293b; }
+
+    p { margin: 0.65rem 0; }
+
+    ul { margin: 0.5rem 0 0.75rem; padding-left: 1.25rem; }
+
+    a { color: var(--brand); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0 1rem;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f8fbfd;
+      color: var(--brand-dark);
+    }
+
+    footer {
+      margin-top: 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Ünlü Technic</div>
+      <h1>Gizlilik Politikası</h1>
+      <p class="updated">Son güncelleme: 22 Haziran 2026</p>
+    </header>
+
+    <main>
+      <p>
+        Ünlü Teknik (“biz”, “şirket”) olarak <strong>Ünlü Technic</strong> mobil uygulamasını
+        (“Uygulama”) işletmekteyiz. Bu Gizlilik Politikası, Uygulamayı kullandığınızda kişisel
+        verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.
+      </p>
+      <p>Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.</p>
+
+      <h2>1. Veri sorumlusu</h2>
+      <p>
+        <strong>Ünlü Teknik</strong><br>
+        E-posta: <a href="mailto:info@unluteknik.com">info@unluteknik.com</a><br>
+        Paket adı: <code>com.unluteknik.unlutechnic.app</code>
+      </p>
+
+      <h2>2. Uygulamanın amacı</h2>
+      <p>
+        Ünlü Technic; yetkili distribütör API’leri üzerinden rulman ve teknik ürün bilgilerine
+        erişim sağlayan, kurumsal kullanıcılar için geliştirilmiş bir mobil uygulamadır.
+        Uygulama; Microsoft hesabı ile kimlik doğrulama, ürün arama ve teknik asistan
+        özellikleri sunar.
+      </p>
+
+      <h2>3. Topladığımız veriler</h2>
+
+      <h3 style="margin:1rem 0 0.4rem;font-size:1rem;color:#1b5f6d;">3.1. Microsoft hesabı ile giriş</h3>
+      <p>Uygulamaya giriş yapmak için Microsoft Entra ID (kurumsal Microsoft hesabı) kullanılır. Bu süreçte Microsoft üzerinden aşağıdaki bilgiler alınabilir:</p>
+      <ul>
+        <li>Ad ve soyad (görünen ad)</li>
+        <li>Kurumsal e-posta adresi</li>
+        <li>Kullanıcı adı (UPN)</li>
+        <li>İş unvanı (varsa)</li>
+        <li>Profil fotoğrafı (varsa)</li>
+      </ul>
+      <p>Bu veriler yalnızca kimlik doğrulama ve profil ekranında gösterim amacıyla kullanılır.</p>
+
+      <h3 style="margin:1rem 0 0.4rem;font-size:1rem;color:#1b5f6d;">3.2. Cihazda saklanan veriler</h3>
+      <ul>
+        <li>Oturum ve kimlik doğrulama belirteçleri (token), uygulama veri klasöründe saklanır</li>
+        <li>Dil ve tema tercihleri (cihazda yerel olarak)</li>
+      </ul>
+
+      <h3 style="margin:1rem 0 0.4rem;font-size:1rem;color:#1b5f6d;">3.3. Ürün arama verileri</h3>
+      <p>
+        Uygulama içinde yaptığınız ürün kodu veya ölçü aramaları, teknik ürün bilgilerini
+        getirmek için SKF API hizmetine iletilir. Bu aramalarda kişisel profil bilgileriniz
+        gönderilmez; yalnızca arama sorgusu iletilir.
+      </p>
+
+      <h3 style="margin:1rem 0 0.4rem;font-size:1rem;color:#1b5f6d;">3.4. Teknik asistan (isteğe bağlı)</h3>
+      <p>
+        Uygulama içindeki teknik asistan özelliği Microsoft 365 / Copilot tabanlı hizmetlere
+        yönlendirme veya gömülü web görünümü üzerinden erişim sağlayabilir. Bu özelliği
+        kullandığınızda Microsoft’un kendi gizlilik politikası ve veri işleme koşulları
+        geçerli olur.
+      </p>
+
+      <h3 style="margin:1rem 0 0.4rem;font-size:1rem;color:#1b5f6d;">3.5. Toplamadığımız veriler</h3>
+      <ul>
+        <li>Konum bilgisi</li>
+        <li>Kişi listesi / rehber</li>
+        <li>SMS veya arama kayıtları</li>
+        <li>Reklam veya davranışsal izleme (analytics) verileri</li>
+        <li>Finansal veya ödeme bilgileri</li>
+      </ul>
+
+      <h2>4. Verilerin kullanım amaçları</h2>
+      <ul>
+        <li>Hesabınızla güvenli giriş yapmanızı sağlamak</li>
+        <li>Profil bilgilerinizi uygulama içinde göstermek</li>
+        <li>Rulman ve teknik ürün araması yapmanızı sağlamak</li>
+        <li>Teknik asistan özelliğine erişim sunmak</li>
+        <li>Uygulamanın güvenliğini ve işlevselliğini korumak</li>
+      </ul>
+
+      <h2>5. Verilerin paylaşımı</h2>
+      <p>Kişisel verilerinizi satmayız ve kiralamayız.</p>
+      <p>Veriler yalnızca hizmetin sunulması için gerekli olduğu ölçüde aşağıdaki üçüncü taraflarla paylaşılabilir:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Hizmet sağlayıcı</th>
+            <th>Amaç</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Microsoft (Entra ID, Microsoft Graph, Microsoft 365)</td>
+            <td>Kimlik doğrulama, profil bilgileri, teknik asistan</td>
+          </tr>
+          <tr>
+            <td>SKF</td>
+            <td>Ürün ve teknik veri sorguları</td>
+          </tr>
+          <tr>
+            <td>Microsoft Azure</td>
+            <td>Uygulama altyapısı ve güvenli anahtar yönetimi</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>6. Veri saklama süresi</h2>
+      <ul>
+        <li>Oturum belirteçleri: Oturum süresi boyunca veya çıkış yapana kadar cihazda saklanır</li>
+        <li>Profil bilgileri: Uygulama oturumu açıkken bellekte tutulur; kalıcı sunucu veritabanında profil arşivi tutulmaz</li>
+        <li>Çıkış yaptığınızda cihazdaki oturum verileri silinir</li>
+      </ul>
+
+      <h2>7. Veri güvenliği</h2>
+      <ul>
+        <li>HTTPS üzerinden şifreli iletişim</li>
+        <li>Microsoft kimlik doğrulama altyapısı</li>
+        <li>Cihazda yerel token saklama</li>
+        <li>API anahtarlarının güvenli yapılandırma ile yönetimi</li>
+      </ul>
+      <p>Hiçbir yöntem %100 güvenlik garantisi vermez; makul teknik ve idari önlemler alınır.</p>
+
+      <h2>8. Haklarınız</h2>
+      <p>KVKK ve ilgili mevzuat kapsamında aşağıdaki haklara sahipsiniz:</p>
+      <ul>
+        <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+        <li>İşlenmişse buna ilişkin bilgi talep etme</li>
+        <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme</li>
+        <li>Silinmesini veya yok edilmesini isteme</li>
+        <li>İşlemeye itiraz etme</li>
+      </ul>
+      <p>Talepleriniz için: <a href="mailto:info@unluteknik.com">info@unluteknik.com</a></p>
+
+      <h2>9. Çocukların gizliliği</h2>
+      <p>
+        Uygulama kurumsal kullanım içindir ve 13 yaş altı çocuklara yönelik değildir.
+        Bilerek çocuklardan veri toplanmaz.
+      </p>
+
+      <h2>10. Politika değişiklikleri</h2>
+      <p>
+        Bu politika zaman zaman güncellenebilir. Önemli değişikliklerde güncelleme tarihi
+        revize edilir. Güncel sürüm her zaman yayınlandığı web adresinde yer alır.
+      </p>
+
+      <h2>11. İletişim</h2>
+      <p>
+        Gizlilik ile ilgili sorularınız için:<br>
+        <strong>Ünlü Teknik</strong><br>
+        E-posta: <a href="mailto:info@unluteknik.com">info@unluteknik.com</a>
+      </p>
+    </main>
+
+    <footer>
+      © 2026 Ünlü Teknik — Ünlü Technic
+    </footer>
+  </div>
+</body>
+</html>
